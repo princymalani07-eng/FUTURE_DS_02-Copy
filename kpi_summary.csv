@@ -1,0 +1,16 @@
+KPI,Value
+Total accounts,500
+Churned accounts (churn_flag),110
+Account churn rate %,22.0
+Retention rate %,78.0
+Subscription churn rate %,9.7
+Active MRR $,10159608
+MRR of ended subscriptions $,1179139
+"Avg subscription age (days, incl. active)",160.9
+Accounts with at least one churn event,352
+Observation end date,2024-12-31
+Average customer lifetime (days),193.9
+Minimum customer lifetime (days),0
+Maximum customer lifetime (days),729
+Churned (has event) average lifetime (days),133.1
+Active (no event) average observed lifetime (days),338.7
